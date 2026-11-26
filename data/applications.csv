@@ -1,0 +1,8 @@
+application_id,name,description,owner,criticality,lifecycle,technology
+APP-001,Customer Portal,Self-service portal for customers,Digital Channels,High,Active,React
+APP-002,Order Management,Manages order lifecycle,,High,Active,Java
+APP-003,Customer CRM,Customer relationship management,Sales Operations,High,Active,Salesforce
+APP-004,Analytics Lake,Enterprise reporting and analytics,Data Platform,Medium,Active,Snowflake
+APP-005,Legacy Billing,Legacy billing and invoicing,Finance,Medium,Retiring,COBOL
+APP-006,Customer Portal,Duplicate portal record,Digital Channels,High,Active,React
+APP-007,Identity Provider,Authentication and access management,Security,High,Active,Keycloak

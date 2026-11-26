@@ -1,0 +1,7 @@
+data_object_id,name,description,owner,sensitivity,system_of_record
+DO-001,Customer,Customer profile and contact details,Data Governance,Confidential,APP-003
+DO-002,Order,Order header and line details,Commerce,Internal,APP-002
+DO-003,Invoice,Invoice and payment details,Finance,Confidential,APP-005
+DO-004,Sales Metrics,Aggregated sales measures,Data Platform,Internal,APP-004
+DO-005,Identity,User identity and credential metadata,Security,Restricted,APP-007
+DO-006,Customer,Duplicate customer object,Data Governance,Confidential,APP-003

@@ -1,0 +1,8 @@
+process_id,application_id,relationship
+BP-001,APP-002,uses
+BP-001,APP-001,initiates
+BP-002,APP-003,uses
+BP-003,APP-005,uses
+BP-004,APP-004,uses
+BP-005,APP-007,uses
+BP-006,APP-999,uses

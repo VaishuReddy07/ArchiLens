@@ -1,0 +1,6 @@
+process_id,data_object_id,relationship
+BP-001,DO-002,creates
+BP-002,DO-001,updates
+BP-003,DO-003,creates
+BP-004,DO-004,reads
+BP-005,DO-005,manages

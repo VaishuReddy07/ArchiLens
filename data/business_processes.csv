@@ -1,0 +1,7 @@
+process_id,name,description,owner,criticality
+BP-001,Place order,Create and submit customer orders,Commerce,High
+BP-002,Manage customer,Maintain customer profile and interactions,Sales Operations,High
+BP-003,Issue invoice,Generate invoices for completed orders,Finance,Medium
+BP-004,Analyze sales,Produce sales performance reports,Data Platform,Low
+BP-005,Manage identity,Authenticate users and authorize access,Security,High
+BP-006,Unmapped process,Process awaiting application mapping,Operations,Low
